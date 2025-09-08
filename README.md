@@ -764,7 +764,8 @@
 - [Gabriel Pato](https://www.youtube.com/channel/UC70YG2WHVxlOJRng4v-CIFQ) - Canal sobre tecnologia e hacking 
 - [Google Developers](https://www.youtube.com/user/GoogleDevelopers) - Canal oficial da comunidade de desenvolvedores da Google 
 - [Guia do Programador](https://www.youtube.com/c/GuiadoProgramador) - Canal de cursos de NodeJS gratuitos 
-- [Guru da Ciência](https://www.youtube.com/user/LimaoAzeddo) - Canal sobre tecnologia e ciências 
+- [Guru da Ciência](https://www.youtube.com/user/LimaoAzeddo) - Canal sobre tecnologia e ciências
+- [Matheus Battisti - Hora de Codar](https://www.youtube.com/@MatheusBattisti) - Canal de cursos de Javascript, React Angular, Vue, HTML e CSS, NodeJs e outros.
 - [One Bit Code](https://www.youtube.com/c/OneBitCode) - Canal com aulas de React e Ruby 
 - [O Irmão mais Velho](https://www.youtube.com/channel/UC5cfBZHUQpcMvBJDBaX8-jg/featured) - Aprenda UX/UI, Web e Mobile e desenvolva o seu mindset 
 - [ProgramadorBR](https://www.youtube.com/channel/UCrdgeUeCll2QKmqmihIgKBQ) - Programador brasileiro com atual residência no Canadá 
@@ -883,7 +884,8 @@
 
 ## 🧭 Web Developer Roadmap
 
-- [Web Developer Roadmap](https://github.com/kamranahmedse/developer-roadmap): Trilha de caminhos para seguir para se tornar um desenvolvedor WEB 
+- [Web Developer Roadmap](https://github.com/kamranahmedse/developer-roadmap): Trilha de caminhos para seguir para se tornar um desenvolvedor WEB
+- [roadmap.sh](https://roadmap.sh/): Roteiros, guias e outros conteúdos educacionais para orientar desenvolvedores na escolha de um caminho de aprendizado
 
 ## 🔩 Extensões para o seu navegador
 
@@ -961,7 +963,7 @@
 - [Curso de Java Completo](https://www.youtube.com/playlist?list=PL6vjf6t3oYOrSx2XQKm3yvNxgjtI1A56P)
 - [Curso Programação Java](https://www.youtube.com/playlist?list=PLtchvIBq_CRTAwq_xmHdITro_5vbyOvVw)
 - [Curso de Java para Iniciantes](https://www.youtube.com/playlist?list=PLt2CbMyJxu8iQL67Am38O1j5wKLf0AIRZ)
-
+- [Curso de Java Completo com Certificado e Fórum para dúvidas](http://loiane.training) 
 > Cursos para aprender Java em Espanhol
 - [Curso de Java desde 0](https://www.youtube.com/playlist?list=PLU8oAlHdN5BktAXdEVCLUYzvDyqRQJ2lk)
 - [Curso de programación Java desde cero](https://www.youtube.com/playlist?list=PLyvsggKtwbLX9LrDnl1-K6QtYo7m0yXWB)
